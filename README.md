@@ -1,4 +1,4 @@
-cs student @ uci interested in [cloud] infrastructure, automations, and data pipelines
+cs student @ uci interested in full stack, [cloud] infrastructure, and embedded systems
 
 you can find me around [**Google Developer Group on Campus @ UCI**](https://gdguci.vercel.app), [**Cyber @ UCI**](https://cyberuci.com), or the [**ICS Student Council**](https://studentcouncil.ics.uci.edu/) :)
 
